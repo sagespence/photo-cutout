@@ -1,0 +1,6 @@
+# compiled Apple Vision helper, built from mask.swift on first run
+mask
+output/
+__pycache__/
+.DS_Store
+.venv/
